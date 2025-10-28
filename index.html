@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicios Básicos de JavaScript</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section>
+        <h2>Ejercicio 1: Cambiar contenido</h2>
+        <p id="texto">Texto original</p>
+        <button onclick="cambiarTexto()">Cambiar texto</button>
+    </section>
+
+    <section>
+        <h2>Ejercicio 2: Agregar a lista con texto personalizado</h2>
+        <input type="text" id="nuevoTexto" placeholder="Escribe un nuevo elemento">
+        <button onclick="agregarElemento()">Agregar</button>
+        <ul id="miLista">
+            <li>Lista:</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Ejercicio 3: Mostrar/Ocultar</h2>
+        <p id="contenido">Este es el contenido que se puede ocultar.</p>
+        <button onclick="toggleContenido()">Mostrar/Ocultar</button>
+    </section>
+
+    <section>
+        <h2>Ejercicio 4: Cambiar color</h2>
+        <p id="colorido">¡Hazme colorido!</p>
+        <button onclick="alternarColor()">Cambiar color</button>
+    </section>
+
+    <section>
+        <h2>Ejercicio 5: Contador de clics</h2>
+        <button onclick="contarClic()">Haz clic</button>
+        <p id="contador">Has hecho clic 0 veces.</p>
+    </section> 
+
+    <section>
+        <h2>Ejercicio 6: Validación de formulario</h2>
+        <form onsubmit="validarFormulario(event)">
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="email" id="email" placeholder="Email">
+        <button type="submit">Enviar</button>
+        </form>
+        <p id="mensaje"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
